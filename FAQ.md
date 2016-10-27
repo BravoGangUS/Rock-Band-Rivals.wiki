@@ -2,4 +2,5 @@
 It is a $30 expansion for Rock Band 4.
 
 ###What new features does it include?
-It includes Rockudrama which is a new career mode that uses live-action cutscenes.
+* Rockudrama: A new career mode that uses live-action cutscenes between songs.
+* Rivals Mode: Asynchronous multiplayer mode that lets you form a crew with up to 10 other players and take part in weekly challenges against other crews.
