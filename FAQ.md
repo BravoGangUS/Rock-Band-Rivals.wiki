@@ -1,6 +1,6 @@
 ###What is Rock Band Rivals?
 * It is a $30 expansion for Rock Band 4.
-* New copies of Rock Band 4 with the [white boxart](http://i.imgur.com/S2SBuwg.png) include a code for the Rivals expansion.
+* New copies of Rock Band 4 with the [white boxart](http://i.imgur.com/MlCLSh4.png) include a code for the Rivals expansion.
 
 ###What new features does it include?
 * **Rockudrama**: A new campaign mode that features live-action cutscenes.
