@@ -1,4 +1,4 @@
-![Rock Band Rivals](http://i.imgur.com/MXCvX9Q.png)
+![Rock Band Rivals](http://i.imgur.com/XMZjbLQ.png)
 
 ###What is Rock Band Rivals?
 * It is a $30 expansion for Rock Band 4.
