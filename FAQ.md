@@ -19,6 +19,7 @@
 * Petty Morals – “Mean Girls”
 * The Red Chord – “Hour of Rats”
 * Ruby Rose Fox – “Pain Killer”
+* Skratch’N Snyf - "S.O.M.P."
 * The Warning Shots – “Closer, Closer”
 * When Particles Collide – “Constant Disaster”
 * Worshipper – “Black Corridor”
