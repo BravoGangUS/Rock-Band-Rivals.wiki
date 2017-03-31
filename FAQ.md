@@ -10,8 +10,16 @@
 * **Future content updates**: New features that get added to Rock Band 4 in the future will only be available if you have the Rivals Expansion.
 
 ### What songs does Rivals include?
+* Animal Flag - “Sink”
 * Bearstronaut - “Shadow”
+* Bent Knee – “These Hands”
+* Black Beach - “No Place For Me”
+* Creaturos - “History Repeats”
+* Dutch ReBelle - “RudeBoys”
 * Goddamn Draculas – “Bethany”
+* Julie Rhodes - “Hurry Up (& Wait For You)”
+* Littlefoot - “Casablanca”
+* Michael Christmas - “Cross That Line”
 * Nemes - “Black Streak”
 * Newfane – “I Recognize”
 * Parlour Bells - “Never Let ‘Em Hold Ya Back”
@@ -19,7 +27,10 @@
 * Petty Morals – “Mean Girls”
 * The Red Chord – “Hour of Rats”
 * Ruby Rose Fox – “Pain Killer”
+* Ruby Rose Fox - “Skydiver”
 * Skratch’N Snyf - "S.O.M.P."
+* STL GLD - “Good”
 * The Warning Shots – “Closer, Closer”
+* Tigerman WOAH - “Alone Time”
 * When Particles Collide – “Constant Disaster”
 * Worshipper – “Black Corridor”
