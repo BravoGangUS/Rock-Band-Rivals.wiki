@@ -9,7 +9,7 @@
 * **New "brutal" gear in the Rock Shop.**
 * **Future content updates**: New features that get added to Rock Band 4 in the future will only be available if you have the Rivals Expansion.
 
-### What songs does Rivals include?
+### What songs are included with Rivals?
 * Animal Flag - “Sink”
 * Bearstronaut - “Shadow”
 * Bent Knee – “These Hands”
