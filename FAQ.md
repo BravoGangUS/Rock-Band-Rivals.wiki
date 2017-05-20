@@ -6,7 +6,7 @@
 * **Rockudrama**: A new campaign mode that features live-action cutscenes.
 * **Rivals Mode**: Asynchronous multiplayer mode that lets you form a crew with up to 10 players and take part in weekly challenges against other crews.
 * **Online Multiplayer**: Synchronous multiplayer mode where you play online with your friends and/or Rivals crew members.
-* **New brutal gear in the Rock Shop.**
+* **New gear in the Rock Shop.**
 * **Future content updates**: New features that get added to Rock Band 4 in the future will only be available if you have the Rivals Expansion.
 
 ### What songs are included with Rivals?
